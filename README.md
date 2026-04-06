@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello there
 
 <!--
 **bhargavaneelabh-web/bhargavaneelabh-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- I am a 9th grade student at Khan Labs School
+- I like astrophysics, coding, and cool stuff
+- you can reach me bhargava.neelabh@gmail.com
+- Fun fact: I can crack my bones at anytime for however long I want.
